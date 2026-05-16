@@ -18,6 +18,13 @@ export const fetchAllProductsService = async () => {
                 }
               }
             }
+            images(first: 1) {
+              edges {
+                node {
+                  url
+                }
+              }
+            }
           }
         }
       }
@@ -38,10 +45,14 @@ export const getSingleProductService = async (productId) => {
       product(id: $id) {
         id
         title
+        description
         descriptionHtml
         vendor
         productType
+        tags
+        status
         createdAt
+        updatedAt
         images(first: 5) {
           edges {
             node {
