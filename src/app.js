@@ -1,6 +1,7 @@
 import express from "express";
 import cors from "cors";
 import morgan from "morgan";
+import helmet from "helmet";
 import productRoute from "./routes/productRoutes.js";
 
 const app = express();
